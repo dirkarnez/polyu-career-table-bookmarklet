@@ -25,4 +25,4 @@
     }
   }, true); // <-- 'true' makes your listener run FIRST, before jQuery's row click
 
-});
+})();
